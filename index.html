@@ -73,6 +73,8 @@ section{padding:56px 0 8px}
 .progress i{display:block;height:100%;background:var(--ok);width:0;transition:width .4s}
 .ptext{font-size:14px;color:var(--ink-2);margin-top:6px}
 
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.links .btn{font-size:15px;padding:10px 16px}
 /* ---------- Guía Google ---------- */
 details.guide{background:var(--white);border:2px solid var(--ink);border-radius:var(--r-m);margin-top:18px}
 details.guide>summary{padding:16px;font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
@@ -222,17 +224,20 @@ nav.bottom a.on{color:var(--cobalt)}
     <li class="step" data-step="google">
       <h3>Activa un año de Gemini a 0 €</h3>
       <p>Google regala 12 meses de Google AI Plus a estudiantes de educación superior mayores de 18 años. Se puede canjear hasta el <strong>31 de diciembre de 2026</strong>.</p>
-      <p>Abre la guía de abajo antes de empezar: hay cuatro trampas que hacen fallar la solicitud.</p>
+      <p>Lee antes la <a href="#guia" class="openguide">guía de abajo</a>: hay cuatro trampas que hacen fallar la solicitud.</p>
+      <div class="links"><a class="btn" href="https://gemini.google/es/students/?hl=es-ES" target="_blank" rel="noopener">Pedir el año gratis</a><a class="btn ghost" href="https://accounts.google.com/signup" target="_blank" rel="noopener">No tengo Gmail: crear uno</a></div>
       <label class="check"><input type="checkbox"> Hecho: ya tengo Google AI Plus</label>
     </li>
     <li class="step" data-step="cuentas">
       <h3>Crea tus cuentas gratis</h3>
       <p>ChatGPT, Claude y Gemini Notebook con tu Gmail personal. No hace falta pagar nada: con los planes gratis tienes de sobra para clase.</p>
+      <div class="links"><a class="btn ghost" href="https://chatgpt.com/auth/login" target="_blank" rel="noopener">ChatGPT</a><a class="btn ghost" href="https://claude.ai/login" target="_blank" rel="noopener">Claude</a><a class="btn ghost" href="https://notebooklm.google.com" target="_blank" rel="noopener">Gemini Notebook</a><a class="btn ghost" href="https://www.canva.com/signup" target="_blank" rel="noopener">Canva</a></div>
       <label class="check"><input type="checkbox"> Hecho: cuentas creadas</label>
     </li>
     <li class="step" data-step="reto">
       <h3>Haz tu primer reto</h3>
-      <p>Quince minutos. Pide lo mismo a dos IAs y compara qué hace mejor cada una. Lo tienes en <a href="#retos">Practica</a>.</p>
+      <p>Quince minutos. Pide lo mismo a dos IAs y compara qué hace mejor cada una. Lo tienes más abajo, en los retos.</p>
+      <div class="links"><a class="btn ghost" href="#retos">Ir al primer reto</a></div>
       <label class="check"><input type="checkbox"> Hecho: primer reto superado</label>
     </li>
   </ol>
@@ -244,15 +249,15 @@ nav.bottom a.on{color:var(--cobalt)}
     <div class="in">
       <ol>
         <li>Entra desde el móvil o el ordenador en la página oficial de Gemini para estudiantes y pulsa en el plan para estudiantes a 0 €.</li>
-        <li>Inicia sesión con tu <strong>Gmail personal</strong> (el de siempre), no con el correo del instituto.</li>
+        <li>Inicia sesión con tu <strong>Gmail personal</strong> (el de siempre), no con el correo del instituto. ¿No tienes? <a href="https://accounts.google.com/signup" target="_blank" rel="noopener">Crea uno aquí</a>.</li>
         <li>Google te manda a <strong>SheerID</strong>, la empresa que comprueba que estudias. Busca tu centro. Si no aparece o no puedes entrar con tu usuario del centro, sube un justificante.</li>
         <li>Sube la matrícula de este curso o un certificado del centro. Tiene que verse tu <strong>nombre completo</strong>, el nombre o logo del centro y una <strong>fecha del curso 2026-27</strong>. Una captura de la secretaría virtual también sirve.</li>
-        <li>Añade una forma de pago. No te cobran nada durante 12 meses.</li>
-        <li>Al terminar, pon un recordatorio en el calendario para dentro de 11 meses. Después cuesta 4,99 € al mes si no lo cancelas.</li>
+        <li>Añade una forma de pago. No te cobran nada durante 12 meses. Puedes dejarla preparada en <a href="https://pay.google.com/gp/w/home/paymentmethods" target="_blank" rel="noopener">tus formas de pago de Google</a>.</li>
+        <li>Al terminar, pon un recordatorio para dentro de 11 meses: después cuesta 4,99 € al mes si no lo cancelas. <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Revisar%20renovaci%C3%B3n%20de%20Google%20AI%20Plus&amp;dates=20271101/20271102&amp;details=Mi%20a%C3%B1o%20gratis%20de%20Google%20AI%20Plus%20termina%20pronto.%20Si%20no%20quiero%20pagar%204%2C99%20%E2%82%AC%2Fmes%2C%20cancelar%20en%20https%3A%2F%2Fone.google.com%2Fsettings" target="_blank" rel="noopener">Añadir el recordatorio a Google Calendar</a> (propone el 1 de noviembre de 2027; cámbialo si lo activas otro día). Se cancela en <a href="https://one.google.com/settings" target="_blank" rel="noopener">tu suscripción de Google One</a>.</li>
       </ol>
-      <div class="trap"><b>Trampa 1. Tienes que tener 18 años cumplidos</b> y la misma fecha de nacimiento en tu cuenta de Google y en SheerID.</div>
-      <div class="trap"><b>Trampa 2. Cuentas de menores.</b> Si tu cuenta de Google se creó cuando eras menor y sigue supervisada con Family Link, no vale. Hay que quitar la supervisión primero.</div>
-      <div class="trap"><b>Trampa 3. Grupo familiar.</b> Si estás dentro del grupo familiar de Google de papá o mamá, Google no te deja canjearla. Sal del grupo antes de pedirla.</div>
+      <div class="trap"><b>Trampa 1. Tienes que tener 18 años cumplidos</b> y la misma fecha de nacimiento en tu cuenta de Google y en SheerID. <a href="https://myaccount.google.com/birthday" target="_blank" rel="noopener">Comprobar mi fecha de nacimiento en Google</a>.</div>
+      <div class="trap"><b>Trampa 2. Cuentas de menores.</b> Si tu cuenta de Google se creó cuando eras menor y sigue supervisada con Family Link, no vale. Hay que quitar la supervisión primero, desde <a href="https://families.google.com/families" target="_blank" rel="noopener">tu grupo familiar de Google</a>.</div>
+      <div class="trap"><b>Trampa 3. Grupo familiar.</b> Si estás dentro del grupo familiar de Google de papá o mamá, Google no te deja canjearla. Sal del grupo antes de pedirla: <a href="https://families.google.com/families" target="_blank" rel="noopener">abrir mi grupo familiar</a> y tocar "Abandonar grupo familiar".</div>
       <div class="trap"><b>Trampa 4. Solo tienes tres intentos.</b> Prepara el justificante antes de empezar y no lo pruebes "a ver qué pasa".</div>
       <p><strong>¿Vale para FP?</strong> La ley española incluye el Grado Superior de FP en la educación superior, igual que la universidad. Aun así, quien decide es SheerID, así que no está garantizado. Si os lo rechazan, el plan B gratis sigue siendo muy bueno.</p>
       <p style="margin-top:14px"><a class="btn" href="https://gemini.google/es/students/?hl=es-ES" target="_blank" rel="noopener">Abrir la oferta de Google</a></p>
@@ -282,13 +287,13 @@ nav.bottom a.on{color:var(--cobalt)}
       <p>Comparar respuestas de distintas IA entrena el criterio. Pero hazlo después de dominar Gemini, ChatGPT y Gemini Notebook, no antes.</p>
       <h3>Arena: la opción gratis y sin tarjeta</h3>
       <p>Escribes un prompt, dos IA anónimas responden y tú votas cuál es mejor. Después te dice cuáles eran. Es la forma más rápida de descubrir qué modelo escribe mejor para tu tarea.</p>
-      <p><a class="btn ghost" href="https://lmarena.ai" target="_blank" rel="noopener">Abrir Arena</a></p>
+      <p><a class="btn ghost" href="https://arena.ai" target="_blank" rel="noopener">Abrir Arena</a></p>
       <h3>OpenRouter: para curiosos, con cuidado</h3>
       <ul>
         <li><strong>Gratis:</strong> 50 consultas al día con los modelos marcados como <em>free</em>, y hasta 20 por minuto.</li>
         <li><strong>Si se compran 10 créditos</strong> (unos 10 $ más la comisión de 0,80 $ con tarjeta), el límite gratis sube a 1.000 consultas al día. No es una suscripción, pero tampoco hace falta para estudiar.</li>
         <li><strong>Los modelos gratis no son los mismos que en las apps oficiales.</strong> Suelen ser modelos abiertos más modestos, y sin las herramientas de archivos, imágenes o búsqueda de Gemini y ChatGPT.</li>
-        <li><strong>Privacidad:</strong> algunos proveedores de modelos gratis pueden usar lo que escribes para entrenar. En Ajustes, Privacidad, desactiva esa opción y no subas nada personal.</li>
+        <li><strong>Privacidad:</strong> algunos proveedores de modelos gratis pueden usar lo que escribes para entrenar. Desactiva esa opción en <a href="https://openrouter.ai/settings/privacy" target="_blank" rel="noopener">los ajustes de privacidad de OpenRouter</a> y no subas nada personal.</li>
       </ul>
       <h3>Poe: puntos diarios</h3>
       <p>Reúne muchos modelos en una app con puntos diarios gratis. En 2026 ha recortado bastante el plan gratis, así que da para pocas preguntas con los modelos potentes.</p>
@@ -368,7 +373,7 @@ nav.bottom a.on{color:var(--cobalt)}
     <div class="rule big"><h3>La IA propone, tú decides</h3><p>Tú firmas el trabajo. Si no sabrías defenderlo delante del profe sin la IA, todavía no está terminado.</p></div>
     <div class="rule"><h3>Se inventa cosas con seguridad</h3><p>Cifras, estudios, citas y fechas: compruébalos siempre en la fuente original antes de usarlos.</p></div>
     <div class="rule"><h3>Pregunta a cada profe</h3><p>Cada asignatura puede tener sus normas. Cuando uses IA en un trabajo, dilo y explica para qué.</p></div>
-    <div class="rule"><h3>Nada de datos personales</h3><p>No subas DNI, notas, datos de compañeros ni de clientes reales de prácticas. En ajustes puedes desactivar que tus chats se usen para entrenar.</p></div>
+    <div class="rule"><h3>Nada de datos personales</h3><p>No subas DNI, notas, datos de compañeros ni de clientes reales de prácticas. Puedes revisar qué guarda cada IA: <a href="https://chatgpt.com/#settings/DataControls" target="_blank" rel="noopener">ChatGPT</a>, <a href="https://myactivity.google.com/product/gemini" target="_blank" rel="noopener">Gemini</a> y <a href="https://claude.ai/settings" target="_blank" rel="noopener">Claude</a> (en Privacidad).</p></div>
     <div class="rule"><h3>Personas y marcas reales</h3><p>No crees imágenes de personas reales sin su permiso, ni uses logos de otros como si fueran tuyos.</p></div>
     <div class="rule"><h3>Avisa cuando sea IA</h3><p>En publicidad, si una imagen o un vídeo realista está hecho con IA, indícalo. Es buena práctica y la normativa europea va en esa dirección.</p></div>
     <div class="rule"><h3>Ojo con las pruebas gratis</h3><p>Casi todas piden tarjeta y se renuevan solas. Apunta en el calendario cuándo termina cada una.</p></div>
@@ -533,6 +538,8 @@ document.getElementById("copy").addEventListener("click",function(){
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fallback)}else fallback();
 });
 
+/* ---------- Abrir la guía desde el enlace ---------- */
+document.querySelectorAll(".openguide").forEach(function(a){a.addEventListener("click",function(){document.getElementById("guia").open=true})});
 /* ---------- Plantillas: copiar ---------- */
 function copyText(t,onok,onfail){
   function fb(){var ta=document.createElement("textarea");ta.value=t;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();
@@ -548,15 +555,15 @@ document.getElementById("lib").addEventListener("click",function(e){
 
 /* ---------- Retos ---------- */
 var RETOS=[
- {n:"Dos IAs, un encargo",m:"Fácil. Gemini y ChatGPT",d:"Pide a dos IAs 10 eslóganes para una cafetería de tu barrio. ¿Cuál te da mejores ideas? ¿En qué se parecen?"},
- {n:"Persona en diez minutos",m:"Fácil. Generador de briefs",d:"Usa el generador para crear el buyer persona de una marca que te guste. Señala qué datos son suposiciones."},
- {n:"Del brief al post",m:"Medio. Gemini o Firefly, y Canva",d:"Crea una imagen para un producto, escribe el copy y adáptalo a formato story 9:16."},
- {n:"Investiga con fuentes",m:"Medio. Deep Research o Perplexity",d:"Investiga una tendencia de consumo de tu edad. Comprueba tres cifras abriendo la fuente original."},
- {n:"Estudia con tus apuntes",m:"Medio. Gemini Notebook",d:"Sube un tema de clase, pide un test de 10 preguntas y repite hasta sacar un 9."},
- {n:"Caza el error",m:"Difícil. Cualquier IA",d:"Pide datos de mercado de un sector concreto y busca al menos una cifra inventada o desfasada. Si la encuentras, ya piensas como un profesional."}
+ {n:"Dos IAs, un encargo",m:"Fácil. Gemini y ChatGPT",d:"Pide a dos IAs 10 eslóganes para una cafetería de tu barrio. ¿Cuál te da mejores ideas? ¿En qué se parecen?",l:[["Abrir Gemini","https://gemini.google.com"],["Abrir ChatGPT","https://chatgpt.com"]]},
+ {n:"Persona en diez minutos",m:"Fácil. Generador de briefs",d:"Usa el generador para crear el buyer persona de una marca que te guste. Señala qué datos son suposiciones.",l:[["Ir al generador","#briefs"]]},
+ {n:"Del brief al post",m:"Medio. Gemini o Firefly, y Canva",d:"Crea una imagen para un producto, escribe el copy y adáptalo a formato story 9:16.",l:[["Abrir Gemini","https://gemini.google.com"],["Abrir Firefly","https://firefly.adobe.com"],["Abrir Canva","https://www.canva.com"]]},
+ {n:"Investiga con fuentes",m:"Medio. Deep Research o Perplexity",d:"Investiga una tendencia de consumo de tu edad. Comprueba tres cifras abriendo la fuente original.",l:[["Abrir Gemini","https://gemini.google.com"],["Abrir Perplexity","https://www.perplexity.ai"]]},
+ {n:"Estudia con tus apuntes",m:"Medio. Gemini Notebook",d:"Sube un tema de clase, pide un test de 10 preguntas y repite hasta sacar un 9.",l:[["Abrir Gemini Notebook","https://notebooklm.google.com"]]},
+ {n:"Caza el error",m:"Difícil. Cualquier IA",d:"Pide datos de mercado de un sector concreto y busca al menos una cifra inventada o desfasada. Si la encuentras, ya piensas como un profesional.",l:[["Comparar en Arena","https://arena.ai"]]}
 ];
 document.getElementById("retosList").innerHTML=RETOS.map(function(r,i){
-  return '<div class="reto" data-reto="'+i+'"><h3>Reto '+(i+1)+'. '+r.n+'</h3><div class="meta">'+r.m+'</div><p>'+r.d+'</p><label class="check"><input type="checkbox"> Superado</label></div>';
+  return '<div class="reto" data-reto="'+i+'"><h3>Reto '+(i+1)+'. '+r.n+'</h3><div class="meta">'+r.m+'</div><p>'+r.d+'</p><div class="links">'+r.l.map(function(x){return '<a class="btn ghost" href="'+x[1]+'"'+(x[1].charAt(0)==="#"?'':' target="_blank" rel="noopener"')+'>'+x[0]+'</a>'}).join("")+'</div><label class="check"><input type="checkbox"> Superado</label></div>';
 }).join("");
 
 /* ---------- Checks persistentes ---------- */
